@@ -1,0 +1,14 @@
+﻿*.pdf
+*.local.json
+*.local.csv
+.env
+.env.*
+*.pem
+__pycache__/
+*.pdf
+*.local.json
+*.local.csv
+.env
+.env.*
+*.pem
+__pycache__/

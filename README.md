@@ -32,12 +32,40 @@
 ## 📚 Menu
 
 - [🚀 Start Here — Pick Your Level](#-start-here--pick-your-level)
+- [📄 PDF Index — One by One](#-pdf-index--one-by-one)
 - [📖 Study by Skill](#-study-by-skill)
 - [🎯 Exams: JLPT · JFT-Basic · SSW](#-exams-jlpt--jft-basic--ssw)
 - [🇱🇰 For Sri Lankan Learners](#-for-sri-lankan-learners)
 - [🌐 Official Free Resources](#-official-free-resources)
 - [❓ FAQ](#-faq)
 - [🤝 Contribute](#-contribute)
+
+---
+
+## 📄 PDF Index — One by One
+
+Every published PDF, listed one by one so you can find it easily:
+
+| # | PDF Name | Level | Open |
+|---|---|---|---|
+| 1 | PILOT-PDF-001 — Synthetic pilot PDF / パイロットPDF | Pilot | [Open](https://neverlost-japan.rttthushan2.workers.dev/library/pdfs) |
+
+> New PDFs are added here one by one as they are published — [search the full library](https://neverlost-japan.rttthushan2.workers.dev/library/pdfs).
+
+### 🟢 N5
+Coming soon.
+
+### 🔵 N4
+Coming soon.
+
+### 🟡 N3
+Coming soon.
+
+### 🟠 N2
+Coming soon.
+
+### 🔴 N1
+Coming soon.
 
 ---
 

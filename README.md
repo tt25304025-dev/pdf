@@ -55,6 +55,8 @@ Every published PDF, listed one by one so you can find it easily:
 ### 🟢 N5
 Coming soon.
 
+- [N5 Particles Guide](resources/n5-particles-sinhala.md)
+
 ### 🔵 N4
 Coming soon.
 
